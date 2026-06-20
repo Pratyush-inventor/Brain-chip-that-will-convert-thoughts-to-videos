@@ -1,0 +1,2 @@
+# Brain-chip-that-will-convert-thoughts-to-videos
+This is a idea of creating a brain chip that will be made up of a conducting plastic that will prevent the reactions the  from the brain the output is that  the video waves that it will capture will be shown with the help of  bluetooth the energy will be taken from the neurons and instead of connecting nerve to nerve it will connect to a whole part
